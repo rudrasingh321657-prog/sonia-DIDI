@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sonia Didi ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:'Hind Siliguri',sans-serif;
+  background:linear-gradient(135deg,#10051f,#301047,#170727);
+  color:white;
+  text-align:center;
+  overflow-x:hidden;
+  min-height:100vh;
+}
+
+.stars{
+ position:fixed;inset:0;
+ background-image:radial-gradient(#fff 1px,transparent 1px);
+ background-size:35px 35px;
+ opacity:.35;pointer-events:none;
+}
+
+header{padding:65px 15px 25px;position:relative}
+
+.crown{font-size:55px;animation:float 2s infinite}
+
+h1{
+ color:#ffdc85;
+ font-size:clamp(32px,8vw,48px);
+ text-shadow:0 0 20px #d99c37;
+ margin:18px 0;
+}
+
+.subtitle{font-size:17px;color:#f0d7ff}
+
+.date{color:#ffd77c;margin-top:15px}
+
+@keyframes float{
+  50%{transform:translateY(-12px)}
+}
+
+.section{
+ position:relative;
+ max-width:520px;
+ margin:25px auto;
+ padding:28px 20px;
+ width:90%;
+ background:#ffffff10;
+ border:1px solid #d5a64f;
+ border-radius:22px;
+ box-shadow:0 0 25px #e7ae4b25;
+}
+
+.section h2{
+ color:#ffdc85;
+ margin-bottom:18px;
+ font-size:25px;
+}
+
+.poem{
+ font-size:19px;
+ line-height:2.1;
+ color:#fff0f8;
+ white-space:pre-line;
+}
+
+.heart{color:#ff91c5}
+
+button{
+ padding:14px 25px;
+ border:none;
+ border-radius:30px;
+ background:linear-gradient(45deg,#d89b35,#ffe5a2);
+ color:#38164a;
+ font-size:16px;
+ font-weight:bold;
+ cursor:pointer;
+ margin:15px 0;
+}
+
+button:active{transform:scale(.96)}
+
+#surprise{display:none}
+
+.cake{
+ font-size:85px;
+ margin:15px;
+ animation:float 2s infinite;
+}
+
+footer{
+ padding:35px 15px;
+ color:#e9c8f5;
+}
+
+.balloon{
+ position:fixed;
+ bottom:-100px;
+ font-size:35px;
+ z-index:5;
+ animation:rise 7s linear forwards;
+ pointer-events:none;
+}
+
+@keyframes rise{
+ to{transform:translateY(-120vh) rotate(25deg);opacity:0}
+}
+
+.sparkle{
+ position:fixed;
+ pointer-events:none;
+ animation:fall 3s linear forwards;
+ z-index:10;
+}
+
+@keyframes fall{
+ to{transform:translateY(100vh) rotate(360deg);opacity:0}
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<header>
+ <div class="crown">👑</div>
+ <h1>Happy Birthday<br>Sonia Didi!</h1>
+ <p class="subtitle">A Special Day For A Special Didi ❤️</p>
+ <p class="date">✨ 3 December 2026 ✨</p>
+ <div class="cake">🎂</div>
+ <button onclick="celebrate()">Celebrate Birthday 🎉</button>
+</header>
+
+<div class="section">
+ <h2>💌 প্রিয় Sonia Didi</h2>
+ <p class="poem">
+আজকের এই বিশেষ দিনে,
+তোমার জন্য রইল অনেক ভালোবাসা।
+তোমার জীবন ভরে উঠুক
+সুখ, শান্তি আর আনন্দে। ❤️
+ </p>
+</div>
+
+<div class="section">
+ <h2>🌹 কিছু মনের কথা 🌹</h2>
+
+ <div class="poem">
+কখনও বকো, কখনও হাসো,
+কখনও করো রাগ।
+তোমার সঙ্গে কাটানো মুহূর্ত,
+জীবনের সেরা ভাগ। 💗
+
+সময় যাবে, দিনও বদলাবে,
+বদলাবে চারপাশ।
+তবুও তোমার জন্য থাকবে,
+ভালোবাসা অফুরান। ❤️
+
+হয়তো মুখে বলি না কখনও,
+কতটা ভালোবাসি।
+তুমি পাশে থাকলে দিদি,
+সব কষ্ট ভুলে হাসি। 🥹
+
+আর যদি জন্ম আবার হয়,
+একটাই প্রার্থনা করি।
+আবার যেন তোমারই ছোট ভাই হয়ে,
+এই পৃথিবীতে আসতে পারি। ❤️
+ </div>
+</div>
+
+<div class="section">
+ <h2>🎁 A Little Surprise</h2>
+ <p>দিদি, তোমার জন্য ছোট্ট একটা উপহার আছে!</p>
+ <button onclick="openSurprise()">Open Your Surprise 💝</button>
+
+ <div id="surprise">
+  <h2>❤️ অনেক অনেক ভালোবাসা ❤️</h2>
+  <p class="poem">
+তুমি সবসময় ভালো থেকো,
+হাসিখুশি থেকো।
+তোমার প্রতিটি স্বপ্ন পূরণ হোক।
+
+শুভ জন্মদিন দিদি! 🌸
+  </p>
+ </div>
+</div>
+
+<footer>
+ <p>Made With ❤️ By Your ছোট ভাই</p>
+ <p>Forever Special — Sonia Didi 👑</p>
+ <p>© 2026 Birthday Celebration</p>
+</footer>
+
+<script>
+function celebrate(){
+ for(let i=0;i<35;i++){
+  let b=document.createElement("div");
+  b.className="balloon";
+  b.innerHTML=["🎈","💗","✨","🎊"][Math.floor(Math.random()*4)];
+  b.style.left=Math.random()*100+"vw";
+  b.style.animationDelay=Math.random()*2+"s";
+  document.body.appendChild(b);
+  setTimeout(()=>b.remove(),9000);
+ }
+
+ for(let i=0;i<45;i++){
+  let s=document.createElement("div");
+  s.className="sparkle";
+  s.innerHTML="✨";
+  s.style.left=Math.random()*100+"vw";
+  s.style.top="-20px";
+  document.body.appendChild(s);
+  setTimeout(()=>s.remove(),3000);
+ }
+}
+
+function openSurprise(){
+ document.getElementById("surprise").style.display="block";
+ celebrate();
+}
+</script>
+
+</body>
+</html>
